@@ -1,0 +1,77 @@
+[
+  {
+    "question": "What is your refund policy?",
+    "answer": "We offer full refunds up to 7 days before the event. Between 3-7 days before the event, we offer a 50% refund. Within 3 days of the event, tickets are non-refundable. Please contact support@events.com to process your refund.",
+    "category": "policy"
+  },
+  {
+    "question": "Can I bring food and drinks to the events?",
+    "answer": "Outside food and beverages are not permitted at our venues. However, we have a wide variety of food vendors and concession stands available at all events. Water bottles (sealed) are allowed.",
+    "category": "policy"
+  },
+  {
+    "question": "Is there parking available?",
+    "answer": "Yes! We offer on-site parking for $15 per vehicle. Parking is available on a first-come, first-served basis. We also recommend using ride-sharing services or public transportation when possible.",
+    "category": "logistics"
+  },
+  {
+    "question": "Are the events wheelchair accessible?",
+    "answer": "Yes, all our venues are ADA compliant and wheelchair accessible. We offer designated seating areas and accessible restrooms. Please contact us in advance if you need special accommodations.",
+    "category": "accessibility"
+  },
+  {
+    "question": "What items are prohibited at events?",
+    "answer": "Prohibited items include: weapons, illegal substances, outside alcohol, professional cameras, drones, laser pointers, and large bags (over 12x12x6 inches). All bags are subject to search.",
+    "category": "policy"
+  },
+  {
+    "question": "Can I transfer my ticket to someone else?",
+    "answer": "Yes, tickets can be transferred through your account dashboard. Log in to your account, select the ticket, and choose 'Transfer Ticket'. Enter the recipient's email address to complete the transfer.",
+    "category": "tickets"
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept all major credit cards (Visa, MasterCard, American Express, Discover), debit cards, and PayPal. Payment is processed securely through Stripe.",
+    "category": "payment"
+  },
+  {
+    "question": "Are children allowed at events?",
+    "answer": "Children are welcome at most events! Children under 2 years old do not require a ticket if sitting on a parent's lap. Children 2 and older require their own ticket. Some events may have age restrictions - please check the specific event details.",
+    "category": "policy"
+  },
+  {
+    "question": "What time do gates open?",
+    "answer": "Gates typically open 1 hour before the event start time. We recommend arriving early to allow time for parking, security screening, and finding your seats. Check your specific event details for exact times.",
+    "category": "logistics"
+  },
+  {
+    "question": "What happens if an event is cancelled?",
+    "answer": "In the rare case of event cancellation, you will receive a full refund automatically within 5-7 business days. We will notify you via email and text message if we have your contact information on file.",
+    "category": "policy"
+  },
+  {
+    "question": "Can I upgrade my ticket after purchase?",
+    "answer": "Yes! You can upgrade your ticket by contacting our support team at least 48 hours before the event. Upgrades are subject to availability and you'll pay the difference in price.",
+    "category": "tickets"
+  },
+  {
+    "question": "Do you offer group discounts?",
+    "answer": "Yes, we offer group discounts for parties of 10 or more. Groups of 10-19 receive 10% off, 20-49 receive 15% off, and 50+ receive 20% off. Contact groups@events.com for group bookings.",
+    "category": "tickets"
+  },
+  {
+    "question": "Is re-entry allowed?",
+    "answer": "Re-entry policies vary by event. Most single-day events do not allow re-entry. Multi-day festival passes typically allow re-entry. Please check your specific event details or ask staff at the venue.",
+    "category": "policy"
+  },
+  {
+    "question": "How do I contact customer support?",
+    "answer": "You can reach our support team via email at support@events.com, phone at 1-800-EVENTS-1, or through our live chat on the website. Support hours are Monday-Friday 9AM-8PM EST, and Saturday-Sunday 10AM-6PM EST.",
+    "category": "support"
+  },
+  {
+    "question": "What COVID-19 safety measures are in place?",
+    "answer": "We follow all local health guidelines. Current measures include: optional mask-wearing, enhanced cleaning protocols, hand sanitizer stations throughout venues, and contactless payment options. Requirements may change based on local regulations.",
+    "category": "safety"
+  }
+]

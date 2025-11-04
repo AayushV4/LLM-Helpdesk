@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Summer Music Festival 2024",
+    "date": "2024-07-15",
+    "time": "2:00 PM - 11:00 PM",
+    "location": "Central Park Amphitheater",
+    "description": "Annual summer music festival featuring 20+ artists across multiple stages. Genres include rock, pop, indie, and electronic music.",
+    "category": "music",
+    "tickets_available": true,
+    "ticket_price": "$75 - $150",
+    "capacity": 10000
+  },
+  {
+    "name": "Food & Wine Tasting Experience",
+    "date": "2024-06-22",
+    "time": "6:00 PM - 10:00 PM",
+    "location": "Waterfront Convention Center",
+    "description": "Sample cuisines from 30+ local restaurants and wineries. Includes live cooking demonstrations and sommelier-led wine tastings.",
+    "category": "food",
+    "tickets_available": true,
+    "ticket_price": "$60",
+    "capacity": 500
+  },
+  {
+    "name": "Tech Innovation Conference",
+    "date": "2024-08-10",
+    "time": "9:00 AM - 6:00 PM",
+    "location": "Downtown Convention Center",
+    "description": "Two-day conference featuring keynote speakers, workshops, and networking opportunities. Focus on AI, blockchain, and emerging technologies.",
+    "category": "conference",
+    "tickets_available": true,
+    "ticket_price": "$200 - $500",
+    "capacity": 2000
+  },
+  {
+    "name": "Family Fun Fair",
+    "date": "2024-07-04",
+    "time": "10:00 AM - 8:00 PM",
+    "location": "Community Fairgrounds",
+    "description": "Family-friendly event with carnival rides, games, food vendors, and live entertainment. Perfect for all ages!",
+    "category": "family",
+    "tickets_available": true,
+    "ticket_price": "$25 (kids under 5 free)",
+    "capacity": 5000
+  },
+  {
+    "name": "Jazz Night Under the Stars",
+    "date": "2024-06-30",
+    "time": "7:00 PM - 11:00 PM",
+    "location": "Botanical Gardens",
+    "description": "Intimate evening of live jazz music in the beautiful setting of our botanical gardens. Bring blankets and chairs!",
+    "category": "music",
+    "tickets_available": true,
+    "ticket_price": "$40",
+    "capacity": 800
+  },
+  {
+    "name": "Craft Beer Festival",
+    "date": "2024-09-14",
+    "time": "1:00 PM - 7:00 PM",
+    "location": "Historic Brewery District",
+    "description": "Sample craft beers from 50+ breweries. Includes food trucks, live music, and brewery tours. 21+ only.",
+    "category": "food",
+    "tickets_available": true,
+    "ticket_price": "$50 (includes tasting mug)",
+    "capacity": 3000
+  },
+  {
+    "name": "Art & Culture Walk",
+    "date": "2024-06-25",
+    "time": "10:00 AM - 6:00 PM",
+    "location": "Arts District Downtown",
+    "description": "Self-guided walking tour of galleries, studios, and street art. Meet local artists and purchase original works.",
+    "category": "art",
+    "tickets_available": false,
+    "ticket_price": "Free",
+    "capacity": null
+  },
+  {
+    "name": "Marathon & 5K Run",
+    "date": "2024-10-05",
+    "time": "7:00 AM - 12:00 PM",
+    "location": "City Center (Start/Finish)",
+    "description": "Annual marathon and 5K race through scenic city routes. Includes finisher medals, t-shirts, and post-race celebration.",
+    "category": "sports",
+    "tickets_available": true,
+    "ticket_price": "$45 - $95",
+    "capacity": 5000
+  },
+  {
+    "name": "Comedy Night Spectacular",
+    "date": "2024-07-20",
+    "time": "8:00 PM - 10:30 PM",
+    "location": "Laugh Factory Theater",
+    "description": "Evening of stand-up comedy featuring nationally-recognized comedians. Ages 18+.",
+    "category": "comedy",
+    "tickets_available": true,
+    "ticket_price": "$35 - $65",
+    "capacity": 400
+  },
+  {
+    "name": "Holiday Market & Craft Fair",
+    "date": "2024-12-15",
+    "time": "10:00 AM - 8:00 PM",
+    "location": "Town Square",
+    "description": "Shop for unique handmade gifts from local artisans. Includes hot chocolate, carolers, and photos with Santa.",
+    "category": "market",
+    "tickets_available": false,
+    "ticket_price": "Free admission",
+    "capacity": null
+  }
+]
